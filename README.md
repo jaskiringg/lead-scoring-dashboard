@@ -101,9 +101,9 @@ WhatsApp bot (qualification)          Refrens CRM (source of truth)
 
 ## Screenshot — Rep assignment portal
 
-![Lead Intelligence Portal — rep drawer with scored lead cards](docs/screenshots/dashboard-shell.png)
+![Lead Intelligence Portal — rep drawer with scored lead cards](docs/screenshots/rep-portal.png)
 
-*Streamlit rep view: intent band, score, SLA badge, coaching hints, Pick Lead action. Data anonymized.*
+*Streamlit rep view: intent band, score, SLA badge, coaching hints, Pick Lead action. Phone/name blurred — representative UI matching production.*
 
 ---
 
